@@ -74,7 +74,7 @@ Patras 5G provides 5G standard-conformant components and Core Network infrastruc
 * 	[Radio equipment](radio-equipment) 5G and 4G RAN[Available gNodeBs](radio-equipment/g-node-bs): AMARISOFT 5G RAN (Classic boxes), 5G RAN open source radio (Lime, SRS)-700-800MHz, 3.5.-3.8GHz, 4G NB-IoT, LTE-M (FhG NB-IOT core) based on AMARISOFT, Various SDR equipment (ETTUS)
 * 	 [Available UEs](radio-equipment/u-es) based on Limemicro’s SDR and SRS software, as well as commercial UEs: Mobile phones LG and Samsung, Huawei CPE, Various SDR equipment, a Drone for URLLC testing
 * 	Monitoring is available through: Graphana, Prometheus,Netdata while OSM also configure with VNF telemetry support
-* 	Patras 5G has mmWave backhaul [Other Devices](radio-equipment/other-devices) to link the access to the core network, and Fixed Wireless Access to provide broadband services to the facility from various locations in the region of Patras and beyond. 
+* 	Patras 5G has mmWave backhaul [Other Devices](radio-equipment/other-devices) to link the access to the core network, and Fixed Wireless Access to provide broadband services to the facility from various locations in the region of Patras and beyond 
 * 	GEANT connectivity is also available
 
 ## P-NET pre-commercial 5G extension
